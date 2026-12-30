@@ -75,6 +75,11 @@ MEAQ-YOLO/
 │           └── QDDHead.py
 ├── examples/
 ├── docs/
+├── Tools/
+│   ├── dataset_manifest.csv
+│   ├── dataset_similarity_audit.py
+│   ├── paper_fps_benchmark.py
+│   └── yolo_static_aug.py
 ├── README.md
 └── LICENSE
 ```
