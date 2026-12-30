@@ -188,7 +188,15 @@ model.export(format="engine")
 
 ## 📄 License
 
-This project is based on the Ultralytics YOLO framework. Please follow the corresponding open-source license requirements when using or modifying this repository.
+## 📄 License
+
+This project is released under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. See the [LICENSE](LICENSE) file for full terms.
+
+- **Upstream license:** This project is built upon the [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) framework (licensed under AGPL-3.0) and includes modifications to it. Accordingly, this repository as a whole is distributed under AGPL-3.0.
+- **Open-source obligations:** Any distribution of this project or its derivative works must comply with AGPL-3.0, including providing the Corresponding Source under AGPL-3.0. If you modify the software and provide access to it remotely over a network (e.g., via an API or web service), you must also offer those users the Corresponding Source (see Section 13 of AGPL-3.0).
+- **Proprietary / closed-source use:** AGPL-3.0 permits commercial use as long as its copyleft and source-availability requirements are met. If you intend to use this project in closed-source commercial products, SaaS services, or embedded/edge deployments (e.g., robots or cameras) **without** open-sourcing derivative works under AGPL-3.0, please review the [Ultralytics licensing terms](https://www.ultralytics.com/license) — Ultralytics requires an Enterprise License for such use of its framework, models, and training pipelines — and obtain any required permissions from the copyright holders of this project's original contributions.
+
+Original copyright notices and license headers from Ultralytics and other third-party components are retained where applicable. If you use this code in your research, citation of our paper is appreciated (see the Citation section below).
 
 ---
 
